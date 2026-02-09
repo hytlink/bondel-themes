@@ -1,0 +1,336 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "subheading_size": 3,
+        "show_title": true,
+        "heading_size": 8,
+        "show_content": true,
+        "text_size": 4,
+        "align_text": "text-left",
+        "width": "wrapper",
+        "bg_color": "",
+        "color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_hero_YtWKhe": {
+      "type": "section-hero",
+      "blocks": {
+        "heading_VYerNt": {
+          "type": "heading",
+          "settings": {
+            "title": "",
+            "heading_size": 8
+          }
+        }
+      },
+      "block_order": [
+        "heading_VYerNt"
+      ],
+      "settings": {
+        "height": "screen-height-three-quarters",
+        "width": "wrapper--full",
+        "image_1": "shopify:\/\/shop_images\/126438090_10158893300281425_7387.jpg",
+        "link": "",
+        "mobile_height": "screen-height-three-quarters--mobile",
+        "flex_align_desktop": "align--middle-center-desktop",
+        "flex_align_mobile": "align--middle-center-mobile",
+        "overlay_opacity": 0,
+        "overlay_color": "#000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "#FFFFFF",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_4nrqpn": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_BpiQgg": {
+          "type": "heading",
+          "settings": {
+            "title": "Helping Pets Find Homes, One Portrait at a Time",
+            "text_size": 8,
+            "padding_bottom": 16
+          }
+        },
+        "text_yaLyxk": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Bondel, we believe in using our passion for pets to make a real difference. <\/p><p>That’s why we’re committed to donating 1% of every sale to Best Friends Animal Society, a leading organization dedicated to rescuing and finding loving homes for pets across the U.S. <\/p><p>Your support helps us contribute to life-saving efforts, ensuring that every purchase not only celebrates the bond with your pet but also helps other animals in need.<\/p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading_BpiQgg",
+        "text_yaLyxk"
+      ],
+      "settings": {
+        "width": "wrapper",
+        "align_text": "text-left",
+        "overlay_opacity": 0,
+        "overlay_color": "#000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "section_double_HgJHn7": {
+      "type": "section-double",
+      "blocks": {
+        "heading_CgKXz4": {
+          "type": "heading",
+          "settings": {
+            "title": "Why We Donate",
+            "text_size": 8,
+            "padding_bottom": 16
+          }
+        },
+        "text_FiALEG": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Each year, millions of pets enter shelters, many facing uncertain futures. <\/p><p>By partnering with Best Friends Animal Society, we’re working toward a world where every pet has a chance to find a forever home. <\/p><p>Your purchase helps provide crucial resources for rescue, rehabilitation, and adoption programs, bringing us closer to the day when every pet is safe, loved, and cared for.<br\/><\/p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        },
+        "buttons_4kmByw": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "Learn more",
+            "button_url": "https:\/\/bestfriends.org\/",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading_CgKXz4",
+        "text_FiALEG",
+        "buttons_4kmByw"
+      ],
+      "settings": {
+        "layout": "",
+        "height": "screen-height-three-quarters",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full",
+        "image_1": "shopify:\/\/shop_images\/451610844_1019739876173908_12701.jpg",
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "",
+        "color": "",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_divider_Hgr9zw": {
+      "type": "section-divider",
+      "settings": {
+        "show_line": true,
+        "width": "wrapper--full-padded",
+        "border_color": "",
+        "bg_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_double_kpjPLh": {
+      "type": "section-double",
+      "blocks": {
+        "heading_bBYqiK": {
+          "type": "heading",
+          "settings": {
+            "title": "How Your Purchase Makes a Difference",
+            "text_size": 8,
+            "padding_bottom": 16
+          }
+        },
+        "text_6waKta": {
+          "type": "text",
+          "settings": {
+            "text": "<p>1% of Every Sale Donated: We donate 1% of each sale directly to Best Friends Animal Society.<\/p><p><strong>Supporting Adoption Efforts:<\/strong> Your contribution helps fund programs that rescue animals from high-risk situations and place them in loving homes.<\/p><p><strong>Making an Impact Together:<\/strong> Every canvas you purchase helps give another pet a second chance at life.<\/p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        },
+        "buttons_ezMiPY": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "Learn more",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading_bBYqiK",
+        "text_6waKta",
+        "buttons_ezMiPY"
+      ],
+      "settings": {
+        "layout": "is-reversed",
+        "height": "screen-height-three-quarters",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full",
+        "image_1": "shopify:\/\/shop_images\/CorbanJeff1072MW_copy_0.jpg",
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "",
+        "color": "",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_divider_tqbzQy": {
+      "type": "section-divider",
+      "settings": {
+        "show_line": true,
+        "width": "wrapper--full-padded",
+        "border_color": "",
+        "bg_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_double_X7YLtL": {
+      "type": "section-double",
+      "blocks": {
+        "heading_99qb8z": {
+          "type": "heading",
+          "settings": {
+            "title": "About Best Friends Animal Society",
+            "text_size": 8,
+            "padding_bottom": 16
+          }
+        },
+        "text_DR6Rh4": {
+          "type": "text",
+          "settings": {
+            "text": "<p>For over 30 years, Best Friends has been at the forefront of animal rescue, leading the charge to end the killing of pets in shelters by 2025. <\/p><p>Their work spans across the U.S., with programs designed to increase adoptions, provide medical care, and educate communities on responsible pet ownership.<\/p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        },
+        "buttons_6NWXwA": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "Learn more",
+            "button_url": "https:\/\/bestfriends.org\/",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading_99qb8z",
+        "text_DR6Rh4",
+        "buttons_6NWXwA"
+      ],
+      "settings": {
+        "layout": "",
+        "height": "screen-height-three-quarters",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full",
+        "image_1": "shopify:\/\/shop_images\/BFAS_16.9-1024x576_8b5454de-bb8e-46cd-916d-8d8f0a252db9.jpg",
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "",
+        "color": "",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_k6RxFL": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_cDrQPd": {
+          "type": "heading",
+          "settings": {
+            "title": "Get Involved",
+            "text_size": 8,
+            "padding_bottom": 16
+          }
+        },
+        "text_YYzzkM": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Join us in supporting Best Friends Animal Society.<\/p><p>Follow us on social media to learn more about the shelters we help and the animals whose lives are changed. <\/p><p>Together, we can make a lasting impact, one portrait at a time.<\/p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        },
+        "buttons_PLQcUL": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "Learn more",
+            "button_url": "https:\/\/www.instagram.com\/bondel.co\/",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading_cDrQPd",
+        "text_YYzzkM",
+        "buttons_PLQcUL"
+      ],
+      "settings": {
+        "width": "wrapper",
+        "align_text": "text-left",
+        "overlay_opacity": 0,
+        "overlay_color": "#000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_hero_YtWKhe",
+    "section_rich_text_4nrqpn",
+    "section_double_HgJHn7",
+    "section_divider_Hgr9zw",
+    "section_double_kpjPLh",
+    "section_divider_tqbzQy",
+    "section_double_X7YLtL",
+    "section_rich_text_k6RxFL"
+  ]
+}

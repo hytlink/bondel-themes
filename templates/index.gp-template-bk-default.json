@@ -1,0 +1,698 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "section_announcement_pDwwMd": {
+      "type": "section-announcement",
+      "blocks": {
+        "text_RzV7eP": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>INDEPENDENCE DAY SALE |</strong></p>",
+            "text_style": "font-body",
+            "color": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        },
+        "text_WcNb8i": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>SAVE UP TO $260 |</strong></p>",
+            "text_style": "font-body",
+            "color": "#fafafa",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        }
+      },
+      "block_order": [
+        "text_RzV7eP",
+        "text_WcNb8i"
+      ],
+      "settings": {
+        "show_border": false,
+        "layout": "marquee",
+        "slider_speed": 7,
+        "text_alignment": "center",
+        "marquee_speed": 100,
+        "direction": "ticker-rtl",
+        "message_spacing": 10,
+        "text_size": 2,
+        "bg_color": "#000000",
+        "color": "#fafafa",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_double_zPqhiK": {
+      "type": "section-double",
+      "blocks": {
+        "subheading_dQhwQW": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "⭐⭐⭐⭐⭐ 10,000+ HAPPY PET PARENTS",
+            "text_size": 3,
+            "padding_bottom": 16
+          }
+        },
+        "heading_JUrdx8": {
+          "type": "heading",
+          "settings": {
+            "title": "Art That Keeps You Smiling, Day After Day.",
+            "text_size": 6,
+            "padding_bottom": 16
+          }
+        },
+        "text_iWgWaD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Hand-drawn. Fast Delivery. Unlimited Revisions.</p>",
+            "text_size": 3,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        },
+        "buttons_4z3HzF": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "SHOP NOW",
+            "button_url": "shopify://products/custom-pet-canvas-abstract-style",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": true,
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "subheading_dQhwQW",
+        "heading_JUrdx8",
+        "text_iWgWaD",
+        "buttons_4z3HzF"
+      ],
+      "settings": {
+        "layout": "is-reversed",
+        "height": "screen-height-three-quarters",
+        "mobile_height": "screen-height-three-quarters--mobile",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/Untitled_df23df3d-1186-488e-9955-d5499edfba59.png",
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "#f8f7f3",
+        "color": "",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "hero": {
+      "type": "section-hero",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "title": "Turn Your Pet Into a Timeless Piece of Art",
+            "heading_size": 8
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "description": "Hand-drawn unique masterpieces. Unlimited revisions for complete satisfaction.",
+            "text_size": 3,
+            "text_style": "font-body"
+          }
+        },
+        "button-1": {
+          "type": "button",
+          "settings": {
+            "link_text": "SHOP NOW",
+            "link": "shopify://products/custom-pet-canvas-abstract-style",
+            "button_type": "btn--secondary hero__btn",
+            "button_size": "btn--large",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "button-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "image-height",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/LANDSCAPE11111ghihijk.png",
+        "link": "",
+        "mobile_height": "screen-height-three-quarters--mobile",
+        "flex_align_desktop": "align--bottom-left-desktop",
+        "flex_align_mobile": "align--bottom-left-mobile",
+        "overlay_opacity": 25,
+        "overlay_color": "#644d3e",
+        "show_overlay_text": true,
+        "bg_color": "",
+        "color": "#ffffff",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich-text-2": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "title": "A Portrait as Unique as Your Pet",
+            "text_size": 7,
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading"
+      ],
+      "settings": {
+        "width": "wrapper--full-padded",
+        "align_text": "text-left",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "",
+        "padding_top": 50,
+        "padding_bottom": 20
+      }
+    },
+    "section_products_image_DcWQ7w": {
+      "type": "section-products-image",
+      "blocks": {
+        "products_FkdYwd": {
+          "type": "products",
+          "settings": {
+            "product_list": [
+              "custom-pet-canvas-abstract-style",
+              "custom-pet-portrait-pop-art-style",
+              "custom-pet-portrait-true-form-style",
+              "custom-pet-portrait-abstract-patriot-style"
+            ],
+            "layout_mobile": "slider"
+          }
+        }
+      },
+      "block_order": [
+        "products_FkdYwd"
+      ],
+      "settings": {
+        "width": "wrapper--full-padded",
+        "reverse_blocks": false,
+        "bg_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_double_9tzXmn": {
+      "type": "section-double",
+      "blocks": {
+        "heading_YyYNzm": {
+          "type": "heading",
+          "settings": {
+            "title": "How it Works",
+            "text_size": 8,
+            "padding_bottom": 16
+          }
+        },
+        "subheading_BpRqmx": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Here's Why We're Different",
+            "text_size": 3,
+            "padding_bottom": 16
+          }
+        },
+        "accordion_QAgVcc": {
+          "type": "accordion",
+          "settings": {
+            "title": "Upload Your Pet's Photo",
+            "content": "<p>Share a clear photo that captures your pet’s personality. This helps us craft a portrait that truly reflects their unique character.</p>",
+            "show_icon": true,
+            "icon_name": "icon-star",
+            "icon_size": 20,
+            "icon_color": "#000000",
+            "padding_bottom": 16
+          }
+        },
+        "accordion_rCrFWh": {
+          "type": "accordion",
+          "settings": {
+            "title": "Review and Approve Your Portrait",
+            "content": "<p>All our portraits are manually drawn by skilled digital artists. </p><p>Within 1-3 days, we’ll send you a preview of your design. </p><p>Need changes? No problem - unlimited revisions are included.</p>",
+            "show_icon": true,
+            "icon_name": "icon-peace",
+            "icon_size": 20,
+            "icon_color": "#000000",
+            "padding_bottom": 16
+          }
+        },
+        "accordion_VxYYKm": {
+          "type": "accordion",
+          "settings": {
+            "title": "Receive Your Canvas",
+            "content": "<p>Once approved, your custom portrait is carefully crafted and shipped to your door in just 5-8 days.</p>",
+            "show_icon": true,
+            "icon_name": "icon-fast-shipment",
+            "icon_size": 20,
+            "icon_color": "#000000",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading_YyYNzm",
+        "subheading_BpRqmx",
+        "accordion_QAgVcc",
+        "accordion_rCrFWh",
+        "accordion_VxYYKm"
+      ],
+      "settings": {
+        "layout": "",
+        "height": "screen-height-two-thirds",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/40x6pit.png",
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "",
+        "color": "",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "double": {
+      "type": "section-double",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "title": "Handcrafted with Care, Just for You",
+            "text_size": 8,
+            "padding_bottom": 16
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our process is designed to ensure you get exactly what you want - down to the smallest detail. We guarantee you'll love the design, the quality, and the experience, every time.</p>",
+            "text_size": 3,
+            "text_style": "font-body",
+            "padding_bottom": 24
+          }
+        },
+        "product_NJkCQ8": {
+          "type": "product",
+          "settings": {
+            "product_list": [
+              "custom-pet-canvas-abstract-style",
+              "custom-pet-portrait-pop-art-style"
+            ],
+            "show_product_card": true,
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "product_NJkCQ8"
+      ],
+      "settings": {
+        "layout": "",
+        "height": "sixty-fifty-height-hero",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full-padded",
+        "image_1": "shopify://shop_images/BAJASITE.png",
+        "image_width": "one-half",
+        "text_alignment": "text-center",
+        "reverse_blocks": true,
+        "bg_color": "#f8f7f3",
+        "color": "",
+        "show_placeholder": true,
+        "padding_top": 82,
+        "padding_bottom": 82
+      }
+    },
+    "rich-text-1": {
+      "type": "section-rich-text",
+      "blocks": {
+        "subheading": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Introducing",
+            "text_size": 3,
+            "padding_bottom": 16
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "title": "Rich text",
+            "text_size": 8,
+            "padding_bottom": 16
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>",
+            "text_size": 3,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        },
+        "buttons-1": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "Learn more",
+            "button_url": "shopify://pages/about",
+            "button_type": "btn--secondary hero__btn",
+            "button_size": "",
+            "button_style": "btn--text",
+            "show_arrow": false,
+            "padding_bottom": 16
+          }
+        },
+        "buttons-2": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "Shop now",
+            "button_url": "shopify://collections/all",
+            "button_type": "btn--black",
+            "button_size": "",
+            "button_style": "btn--text",
+            "show_arrow": false,
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "subheading",
+        "heading",
+        "text",
+        "buttons-1",
+        "buttons-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "width": "wrapper--narrow",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "",
+        "padding_top": 100,
+        "padding_bottom": 62
+      }
+    },
+    "section_divider_H6jAtT": {
+      "type": "section-divider",
+      "settings": {
+        "show_line": true,
+        "width": "wrapper--full-padded",
+        "border_color": "",
+        "bg_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "timeline": {
+      "type": "section-timeline",
+      "blocks": {
+        "timeline-1": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/file-1733449329-1333036769.jpg",
+            "subheading": "Today",
+            "subheading_size": 2,
+            "title": "Order",
+            "heading_size": 6,
+            "text": "<p>Pick your favorite style, share your best pictures and videos and place your order!</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--black",
+            "button_size": "",
+            "button_style": "btn--text",
+            "show_arrow": false
+          }
+        },
+        "timeline-2": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/cat1.png",
+            "subheading": "2-4 Days",
+            "subheading_size": 2,
+            "title": "Approve Your Design",
+            "heading_size": 6,
+            "text": "<p>Our talented design team will quickly get to work and we'll send you a few options to pick from within 2-4 days.</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--black",
+            "button_size": "",
+            "button_style": "btn--text",
+            "show_arrow": false
+          }
+        },
+        "timeline-3": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/WhatsApp_Image_2025-01-18_at_17.57.15.jpg",
+            "subheading": "5-8 Days",
+            "subheading_size": 2,
+            "title": "Get Your Canvas",
+            "heading_size": 6,
+            "text": "<p>Once approved we'll immediately start producing. We produce and ship from within the US and Canada. You'll soon receive your unique canvas with 100% satisfaction guarantee. That's our commitment.</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--black",
+            "button_size": "",
+            "button_style": "btn--text",
+            "show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "timeline-1",
+        "timeline-2",
+        "timeline-3"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": 8,
+        "text": "",
+        "text_size": 4,
+        "text_alignment": "text-left",
+        "show_images": true,
+        "bg_color": "#fcfbf9",
+        "color": "",
+        "dot_background": "",
+        "width": "wrapper--full",
+        "mobile_height": "screen-height-one-half--mobile",
+        "padding_top": 32,
+        "padding_bottom": 62
+      }
+    },
+    "section_double_RfJGTL": {
+      "type": "section-double",
+      "blocks": {
+        "heading_Erd3aD": {
+          "type": "heading",
+          "settings": {
+            "title": "What We Stand For",
+            "text_size": 7,
+            "padding_bottom": 16
+          }
+        },
+        "text_8Wn7qe": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Bondel, we believe in more than just creating the most spectacular and authentic custom canvas. </p><p>We’re here to celebrate the bonds that make life meaningful and give back to the world and those in need.</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        },
+        "accordion_HGDKin": {
+          "type": "accordion",
+          "settings": {
+            "title": "Empathy & Connection",
+            "content": "<p>We understand that pets are more than just companions - they’re family. </p><p>Our work is driven by a deep sense of empathy, aiming to capture the true essence of each pet and the bond they share with their owner.</p>",
+            "show_icon": true,
+            "icon_name": "icon-heart",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "padding_bottom": 16
+          }
+        },
+        "accordion_PPM8hh": {
+          "type": "accordion",
+          "settings": {
+            "title": "Honesty & Transparency",
+            "content": "<p>From start to finish, we keep things clear. You’ll always know exactly what to expect from us.</p>",
+            "show_icon": true,
+            "icon_name": "icon-peace",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "padding_bottom": 16
+          }
+        },
+        "accordion_tqKPGa": {
+          "type": "accordion",
+          "settings": {
+            "title": "Quality Craftsmanship",
+            "content": "<p>We strive to deliver the finest quality in every custom canvas we create. </p><p>From using skilled artists that hand draw your portraits to offering unlimited revisions, we are committed to ensuring that each piece exceeds expectations and brings you joy..</p>",
+            "show_icon": true,
+            "icon_name": "icon-star",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "padding_bottom": 16
+          }
+        },
+        "accordion_nyVPJd": {
+          "type": "accordion",
+          "settings": {
+            "title": "Giving Back",
+            "content": "<p>This is the closest to our hearts. We believe in businesses with social causes. </p><p>That's why 1% of every sale goes to supporting animal shelters and find loving homes for pets Your purchase helps make the world a little brighter.</p>",
+            "show_icon": true,
+            "icon_name": "icon-smile",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading_Erd3aD",
+        "text_8Wn7qe",
+        "accordion_HGDKin",
+        "accordion_PPM8hh",
+        "accordion_tqKPGa",
+        "accordion_nyVPJd"
+      ],
+      "settings": {
+        "layout": "",
+        "height": "screen-height-three-quarters",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/1_2.png",
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "",
+        "color": "",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_divider_zLxMDA": {
+      "type": "section-divider",
+      "settings": {
+        "show_line": true,
+        "width": "wrapper--full-padded",
+        "border_color": "",
+        "bg_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_double_xWEBKy": {
+      "type": "section-double",
+      "blocks": {
+        "heading_k9Vqf4": {
+          "type": "heading",
+          "settings": {
+            "title": "More Than Art - It's About Making a Difference",
+            "text_size": 7,
+            "padding_bottom": 16
+          }
+        },
+        "text_bxHqDp": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Bondel, we’re committed to making a real difference. That’s why 1% of every sale goes to help rescue and find homes for pets in need. Together, we can change lives, one portrait at a time.</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        },
+        "buttons_Ca4UyC": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "Learn more",
+            "button_url": "shopify://pages/giving-back",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading_k9Vqf4",
+        "text_bxHqDp",
+        "buttons_Ca4UyC"
+      ],
+      "settings": {
+        "layout": "is-reversed",
+        "height": "screen-height-three-quarters",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/448314524_1000836848064211_35017.jpg",
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "",
+        "color": "",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "section_announcement_pDwwMd",
+    "section_double_zPqhiK",
+    "hero",
+    "rich-text-2",
+    "section_products_image_DcWQ7w",
+    "section_double_9tzXmn",
+    "double",
+    "rich-text-1",
+    "section_divider_H6jAtT",
+    "timeline",
+    "section_double_RfJGTL",
+    "section_divider_zLxMDA",
+    "section_double_xWEBKy"
+  ]
+}
